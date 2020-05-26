@@ -29,3 +29,7 @@ Netlify has form support. It would be nice to try out the idea of some sort of f
 ## LaTeX
 
 It would be nice to add a 'style' for LaTeX as well. If I also enable this theme as an extension, it could register an extra style for the LaTeX builder. 
+
+## Testing
+
+If I include more configurability to support standard Sphinx behavior, I'd like to think about testing to make sure everything appears as it should be. I don't know if there is a point in using Sphinx's unit tests, or if I want to checkout something like Cypress.
