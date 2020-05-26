@@ -1,5 +1,7 @@
 # Status and Ideas
 
+On this page, I'll collect random ideas that needs further fleshing out. Some of these things may be implemented in a future version of the theme. Hopefully, I'll remember to delete them from this list.
+
 ## API docs
 
 This theme ought to have styles for auto-generated API docs. I don't have a project like this right now, therefore I need to find a small one that I can clone and test.
