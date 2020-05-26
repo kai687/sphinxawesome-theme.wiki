@@ -25,3 +25,7 @@ Was not a concern so far because I understand very little about it at the moment
 ## Feedback and Analytics
 
 Netlify has form support. It would be nice to try out the idea of some sort of feedback mechanism. Also, hook this up to GoogleAnalytics.
+
+## LaTeX
+
+It would be nice to add a 'style' for LaTeX as well. If I also enable this theme as an extension, it could register an extra style for the LaTeX builder. 
