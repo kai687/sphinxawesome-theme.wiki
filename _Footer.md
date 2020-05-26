@@ -1,1 +1,0 @@
-Kai's idea dump for awesome docs
