@@ -16,7 +16,7 @@ Autocomplete instant search. The Typo3 docs have something like that. It must be
 
 ## Performance
 
-For a simple site, I think performance is pretty bad. Since this is a broad topic, I've created a separate page for [Performance](/performance).
+For a simple site, I think performance is pretty bad. Since this is a broad topic, I've created a separate page for [Performance](https://github.com/kai687/sphinxawesome-theme/wiki/Performance).
 
 ## Feedback and Analytics
 
