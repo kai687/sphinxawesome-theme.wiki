@@ -29,3 +29,7 @@ It would be nice to add a 'style' for LaTeX as well. If I also enable this theme
 ## Testing
 
 If I include more configurability to support standard Sphinx behavior, I'd like to think about testing to make sure everything appears as it should be. I don't know if there is a point in using Sphinx's unit tests, or if I want to checkout something like Cypress.
+
+## Documentation
+
+It would be sort of nice to get the available configuration options and their default settings programmatically from the ``theme.conf`` file.
