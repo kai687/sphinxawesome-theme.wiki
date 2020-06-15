@@ -2,9 +2,9 @@
 
 On this page, I'll collect random ideas that needs further fleshing out. Some of these things may be implemented in a future version of the theme. Hopefully, I'll remember to delete them from this list.
 
-## API docs
+## Module docs
 
-This theme ought to have styles for auto-generated API docs. I don't have a project like this right now, therefore I need to find a small one that I can clone and test.
+Some basic styling for module documentation would be nice, although I think `pdoc3` does a much better job at this than any Sphinx-based docs I have seen. I probably need some inspiration from other projects for this, otherwise I'll try to emulate what `pdoc3` does styling wise.
 
 ## I18n
 
