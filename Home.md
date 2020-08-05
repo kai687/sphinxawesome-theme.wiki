@@ -14,10 +14,6 @@ While I probably won't write any documentation in any other language than Englis
 
 Autocomplete instant search. The Typo3 docs have something like that. It must be configurable, so that users can disable it for large indices.
 
-## Performance
-
-For a simple site, I think performance is pretty bad. Since this is a broad topic, I've created a separate page for [Performance](https://github.com/kai687/sphinxawesome-theme/wiki/Performance).
-
 ## Feedback and Analytics
 
 Netlify has form support. It would be nice to try out the idea of some sort of feedback mechanism. Also, hook this up to GoogleAnalytics.
