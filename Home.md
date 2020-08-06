@@ -28,4 +28,4 @@ If I include more configurability to support standard Sphinx behavior, I'd like 
 
 ## Documentation
 
-It would be sort of nice to get the available configuration options and their default settings programmatically from the ``theme.conf`` file.
+It would be sort of nice to get the available configuration options and their default settings programmatically from the ``theme.conf`` file. In order to to that, I need access to the Builder object and call `self.theme.get_options()`. I think that's easiest to get all the theme options. If I hook up the function to an event where the Builder is initialized, that would work. 
