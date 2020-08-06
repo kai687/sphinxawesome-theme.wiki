@@ -1,6 +1,6 @@
 # Status and Ideas
 
-On this page, I'll collect random ideas that needs further fleshing out. Some of these things may be implemented in a future version of the theme. Hopefully, I'll remember to delete them from this list.
+On this page, I'll collect random ideas that need further fleshing out before creating an issue for their implementation.
 
 ## Module docs
 
