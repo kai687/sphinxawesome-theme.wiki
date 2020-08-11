@@ -24,6 +24,10 @@ It would be nice to add a 'style' for LaTeX as well. If I also enable this theme
 
 I would need the `.sty` file to be a Jinja template to replace things like the current year, project name and manual title.
 
+## Docbook Builder and XML toolchain
+
+I want to build an XML version that can be used with existing XML toolchains. This would offer an easier route to PDFs than depending on LaTeX. 
+
 ## Testing
 
 If I include more configurability to support standard Sphinx behavior, I'd like to think about testing to make sure everything appears as it should be. I don't know if there is a point in using Sphinx's unit tests, or if I want to checkout something like Cypress.
