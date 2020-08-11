@@ -22,6 +22,10 @@ Netlify has form support. It would be nice to try out the idea of some sort of f
 
 It would be nice to add a 'style' for LaTeX as well. If I also enable this theme as an extension, it could register an extra style for the LaTeX builder. 
 
+I would need the `.sty` file to be a Jinja template to replace things like the current year, project name and manual title.
+
 ## Testing
 
 If I include more configurability to support standard Sphinx behavior, I'd like to think about testing to make sure everything appears as it should be. I don't know if there is a point in using Sphinx's unit tests, or if I want to checkout something like Cypress.
+
+I think a good start would be a list of things that I expect to work and then manually test this. If I have such a list, I could think about automating the tests. 
