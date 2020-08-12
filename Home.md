@@ -24,6 +24,8 @@ It would be nice to add a 'style' for LaTeX as well. If I also enable this theme
 
 I would need the `.sty` file to be a Jinja template to replace things like the current year, project name and manual title.
 
+This is actually going to come soon as a separate extension. The prototype is already done. 
+
 ## Docbook Builder and XML toolchain
 
 I want to build an XML version that can be used with existing XML toolchains. This would offer an easier route to PDFs than depending on LaTeX. 
