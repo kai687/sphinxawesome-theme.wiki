@@ -2,9 +2,6 @@
 
 On this page, I'll collect random ideas that need further fleshing out before creating an issue for their implementation.
 
-## Module docs
-
-Some basic styling for module documentation would be nice, although I think `pdoc3` does a much better job at this than any Sphinx-based docs I have seen. I probably need some inspiration from other projects for this, otherwise I'll try to emulate what `pdoc3` does styling wise.
 
 ## I18n
 
@@ -17,14 +14,6 @@ Autocomplete instant search. The Typo3 docs have something like that. It must be
 ## Feedback and Analytics
 
 Netlify has form support. It would be nice to try out the idea of some sort of feedback mechanism. Also, hook this up to GoogleAnalytics.
-
-## LaTeX
-
-It would be nice to add a 'style' for LaTeX as well. If I also enable this theme as an extension, it could register an extra style for the LaTeX builder. 
-
-I would need the `.sty` file to be a Jinja template to replace things like the current year, project name and manual title.
-
-This is actually going to come soon as a separate extension. The prototype is already done. 
 
 ## Docbook Builder and XML toolchain
 
