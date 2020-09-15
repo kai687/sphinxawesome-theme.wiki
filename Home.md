@@ -26,10 +26,4 @@ I think a good start would be a list of things that I expect to work and then ma
 
 ## Even better code highlighting
 
-For code blocks, I want to have something like `:lines-added:` and `:lines-removed:` options that would work exactly like the `:emphasize-lines:` option of the current directive. Implementing this will be a pain, as pygments itself does not support it. It is unlikely, I will venture out to do this, but I would need to overwrite the `code-block` directive in order to parse these additional options (this could just be a stub for now). Then, I would probably have to either change the `class PygmentsBridge.highlight_block` implementation (it looks like I can just pass through the `highlight_args` dictionary). But then, I would need to overwrite something in pygments itself to modify the handling. 
-
-It actually isn't that bad. I already have a prototype for the pygments part. I just need to subclass the HtmlFormatter, add a little to the init method and override the _highlight_lines method. That's it. 
-
-In Sphinx, I need to modify the `PygmentsBridge` class to set `html_formatter = BetterHtmlFormatter` that's it. The `kwargs` contain all the information and parsing is up to the formatter. To make use of the new `PygmentsBridge`, I would have to change the builders `init_highlight` method (`class StandaloneHtmlBuilder`). If I'm going to use a separate builder anyway, would there be a way to combine that with some of the postprocessing? 
-
-Then, I need to modify the `code-block` directive to parse the additional arguments like for the `emphasize-lines` option. 
+It works better than I would have thought but has about many places that I need to modify as I anticipated. I need to keep an eye on this and think about better solutions. One way would be to implement all changes upstream, another would be to ask the Sphinx team to expose the ability to provide a different Pygments formatter.
