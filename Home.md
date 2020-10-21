@@ -24,6 +24,10 @@ If I include more configurability to support standard Sphinx behavior, I'd like 
 
 I think a good start would be a list of things that I expect to work and then manually test this. If I have such a list, I could think about automating the tests. 
 
-## Even better code highlighting
+## Code Blocks
 
-It works better than I would have thought but has about many places that I need to modify as I anticipated. I need to keep an eye on this and think about better solutions. One way would be to implement all changes upstream, another would be to ask the Sphinx team to expose the ability to provide a different Pygments formatter.
+I've got the code blocks _with_ syntax highlighting down. Parsed literals also work. What about `::`? They are parsed through pygments, because they aren't parsed literals, but aren't highlighted unless `highlight_language` is set. That means, if I set the document-wide `highlight` or the project-wide `highlight-language` option, `::` may as well be a highlighted block. 
+
+The `default` is meant to be similar to `python3` but falls back to `none`. I think, it can be nice, if you only ever use one programming language in your docs, then the `::` is easier to read and write. 
+
+That means, I need to a) wrap those blocks in a container as well and b) have some logic that only displays `code-lang` if it is neither default nor none.
