@@ -26,4 +26,8 @@ I think a good start would be a list of things that I expect to work and then ma
 
 ## Code Blocks
 
-The issue with code blocks are, that I only implemented the custom logic in the `code-block` directive. If I want any implicit `::` block also to be processed in this fashion, I need to overwrite this directive as well.
+The issue with code blocks are, that I only implemented the custom logic in the `code-block` directive.
+
+The wrapping and adding of elements must not occur on the directive level. The wrapping of the highlighted `<pre>` that comes from pygments must occur in the `visit_literal_block` method, as that is used by all types of literal nodes.
+
+That means, every `literal_block` will be wrapped inside a container, and the extra fluff will be added to all of them, except `parsed-literal` blocks which are for a different purpose.
