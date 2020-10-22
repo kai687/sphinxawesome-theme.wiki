@@ -26,8 +26,4 @@ I think a good start would be a list of things that I expect to work and then ma
 
 ## Code Blocks
 
-I've got the code blocks _with_ syntax highlighting down. Parsed literals also work. What about `::`? They are parsed through pygments, because they aren't parsed literals, but aren't highlighted unless `highlight_language` is set. That means, if I set the document-wide `highlight` or the project-wide `highlight-language` option, `::` may as well be a highlighted block. 
-
-The `default` is meant to be similar to `python3` but falls back to `none`. I think, it can be nice, if you only ever use one programming language in your docs, then the `::` is easier to read and write. 
-
-That means, I need to a) wrap those blocks in a container as well and b) have some logic that only displays `code-lang` if it is neither default nor none.
+The issue with code blocks are, that I only implemented the custom logic in the `code-block` directive. If I want any implicit `::` block also to be processed in this fashion, I need to overwrite this directive as well.
