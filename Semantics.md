@@ -81,6 +81,8 @@ MD5 ("Hello world") = 3e25960a79dbc69b674cd4ec67a72c62
 
 ## Code 
 
-_To represent multiple lines of code, wrap the <code> element within a <pre> element. The <code> element by itself only represents a single phrase of code or line of code._ [MDN docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/code)
+_To represent multiple lines of code, wrap the `<code>` element within a `<pre>` element. The `<code>` element by itself only represents a single phrase of code or line of code._ [MDN docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/code)
 
 according to that, each line of code should be wrapped in a `<code>` tag and all lines should be wrapped inside a `<pre>` tag unless a line of code doesn't make a complete statement. That seems to put an unacceptable burden on the writer. Also, if a `<pre>` tag marks up an element that is to be printed as is, further destructuring seems contradictory.
+
+This is also not mentioned in the [HTML Living standard](https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-code-element)
