@@ -24,4 +24,4 @@ It's clear that I need more testing. Both on the code level, as well as on the v
 
 ## Code Blocks
 
-The only remaining thing now is overflow behavior with highlighted lines. The width is restricted to the width of the highlight div, which has `overflow-x: auto`, so it scrolls horizontally if lines are too long. If a highlighted line overflows, I think it's fine, but if an unhighlighted line overflows, the highlighted line only extends to the width of the div and doesn't overflow. I don't know how to handle this. 
+The only remaining thing now is overflow behavior with highlighted lines. The width is restricted to the width of the highlight div, which has `overflow-x: auto`, so it scrolls horizontally if lines are too long. If a highlighted line overflows, I think it's fine, but if an unhighlighted line overflows, the highlighted line only extends to the width of the pre and looks weird when scrolled.
