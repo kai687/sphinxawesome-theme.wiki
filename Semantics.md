@@ -7,6 +7,7 @@ I found all this on the Mozilla Developer network that quotes the HTML specifica
 ## User input (the keyboard input element)
 
 _The `<kbd>` element represents a span of inline text denoting textual user input from a keyboard, voice input, or any other text entry device._ [MDN docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/kbd)
+[HTML living standard](https://html.spec.whatwg.org/multipage/text-level-semantics.html#the-kbd-element)
 
 ### Examples
 
