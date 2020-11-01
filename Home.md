@@ -24,4 +24,8 @@ It's clear that I need more testing. Both on the code level, as well as on the v
 
 ## Code Blocks
 
-The only remaining thing now is overflow behavior with highlighted lines. The width is restricted to the width of the highlight div, which has `overflow-x: auto`, so it scrolls horizontally if lines are too long. If a highlighted line overflows, I think it's fine, but if an unhighlighted line overflows, the highlighted line only extends to the width of the pre and looks weird when scrolled.
+It would be nice to be able to integrate the `samp` directive into the code block. Currently, the `samp` directive gets treated the same as `parsed-literal` blocks, because it isn't only plain text, it contains the markup. 
+
+This could be implemented as another option to the `code-block` directive, e.g., `:placeholder: <placeholder>` which would mark all occurrences of the string `placeholder` in this current code block.
+
+I'm thinking of implementing this as a filter for pygments. Then, it can be combined with all sorts of lexers.
