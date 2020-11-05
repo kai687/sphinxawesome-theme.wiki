@@ -18,10 +18,6 @@ I need to at least provide support for analytics.
 
 I want to build an XML version that can be used with existing XML toolchains. This would offer an easier route to PDFs than depending on LaTeX. What about alternative parsers? It would be nice to support Markdown (not the commonmark thing though) and Asciidoc.
 
-## Testing
-
-It's clear that I need more testing. Both on the code level, as well as on the visual level. The demo pages need to be set up and structured better to reflect all cases I want to support.
-
 ## Code Blocks
 
 It would be nice to be able to integrate the `samp` directive into the code block. Currently, the `samp` directive gets treated the same as `parsed-literal` blocks, because it isn't only plain text, it contains the markup. 
