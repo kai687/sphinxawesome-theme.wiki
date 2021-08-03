@@ -1,0 +1,3 @@
+- allow the creation of GitHub issues from the docs page
+- analytics would be nice, but I don't want cookies. 
+- a simple feedback with thumbs up/thumbs down would be nice. 
