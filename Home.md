@@ -5,4 +5,5 @@
 - [[Landing page]]
 - [[Theme customization]]
 - [[Code blocks]]
-- [[Analytics Feedback]]
+- [[Analytics and feedback]]
+- [[Logging]]
