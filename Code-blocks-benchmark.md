@@ -9,3 +9,7 @@ Some good examples for awesome code blocks.
 - Each section can have a header (filename with icons, optional).
 - Click-to-copy is per section.
 - Optional linenumbers
+
+## Requirements
+
+- Tabs must be flexible (programming languages, filenames)
