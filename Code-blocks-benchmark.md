@@ -10,6 +10,9 @@ Some good examples for awesome code blocks.
 - Click-to-copy is per section.
 - Optional linenumbers
 
-## Requirements
+## Design requirements
 
-- Tabs must be flexible (programming languages, filenames)
+- Basic code block without any decorations (light theme, dark theme)
+- Code block with a caption (light theme, dark theme)
+- Code block with 1 tab (e.g., programming language) (light theme, dark theme)
+- Code blocks with multiple tabs
